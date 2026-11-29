@@ -18,6 +18,9 @@ npm install      # Instala dependências
 npm run dev      # Servidor de desenvolvimento em http://localhost:3000
 npm run build    # Build de produção
 npm run start    # Serve o build de produção
+npm run lint     # Executa o ESLint (eslint-config-next, core-web-vitals)
+npm run format   # Formata o código com o Prettier
+npm run format:check  # Verifica a formatação sem alterar arquivos
 ```
 
 ## Convenções
